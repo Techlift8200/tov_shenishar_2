@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Assistant", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #1a2a44; /* dark blue */
+  --color-primary-dark: #0f1929;
+  --color-secondary: #c5a059; /* gold */
+  --color-secondary-dark: #a38045;
+  --color-background: #f8f9fa; /* cool white */
+  --color-surface: #e9ecef; /* soft blue-grey */
+}
+
+body {
+  background-color: var(--color-background);
+  color: #333333;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

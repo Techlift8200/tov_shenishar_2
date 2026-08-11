@@ -1,0 +1,6 @@
+{
+  "name": "טוב שנשאר",
+  "description": "מחברים בין אוכל שנשאר מאירועים לבין אנשים שזקוקים לו — לפני שהוא נזרק.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
